@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F5FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Android Services"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#202447"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn and Explore Service Components"
+            android:textSize="14sp"
+            android:textColor="#686B80"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Foreground Service"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2456A6"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Runs in the background with a notification."
+            android:textColor="#555555"
+            android:layout_marginTop="6dp"/>
+
+        <Button
+            android:id="@+id/btnForeground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Foreground Service"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnStopForeground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Foreground Service"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Background Service"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#16834A"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Performs a short task without a UI."
+            android:textColor="#555555"
+            android:layout_marginTop="6dp"/>
+
+        <Button
+            android:id="@+id/btnBackground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Background Service"
+            android:layout_marginTop="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="22dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Bound Service"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#7845B8"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connects an Activity with a Service."
+            android:textColor="#555555"
+            android:layout_marginTop="6dp"/>
+
+        <Button
+            android:id="@+id/btnBind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bind Service"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnUnbind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Unbind Service"/>
+
+        <TextView
+            android:id="@+id/txtResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Service Status: Ready"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#202447"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
