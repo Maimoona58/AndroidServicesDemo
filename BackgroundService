@@ -1,0 +1,41 @@
+
+package com.example.androidservicesdemo;
+
+import android.app.Service;
+import android.content.Intent;
+import android.os.IBinder;
+import android.util.Log;
+
+public class BackgroundService extends Service {
+
+    @Override
+    public int onStartCommand(Intent intent, int flags, int startId) {
+
+        Log.d("BackgroundService", "Background task started");
+
+        new Thread(() -> {
+
+            try {
+                // Simulating a background task
+                Thread.sleep(5000);
+
+                Log.d("BackgroundService",
+                        "Background task completed successfully");
+
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                Log.e("BackgroundService", "Task interrupted");
+            }
+
+            stopSelf(startId);
+
+        }).start();
+
+        return START_NOT_STICKY;
+    }
+
+    @Override
+    public IBinder onBind(Intent intent) {
+        return null;
+    }
+}
